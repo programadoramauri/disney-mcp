@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "disney": {
+      "type": "local",
+      "command": [
+        "docker",
+        "compose",
+        "-f",
+        "/home/amauri/projects/disney-mcp/docker-compose.yml",
+        "run",
+        "--rm",
+        "-T",
+        "mcp"
+      ],
+      "enabled": true
+    }
+  }
+}
